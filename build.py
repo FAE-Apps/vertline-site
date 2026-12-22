@@ -11,7 +11,7 @@ import sys
 
 OUT = pathlib.Path(__file__).resolve().parent
 APP = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else OUT.parent / 'vertline'
-EMAIL = 'support@faeapps.com'
+EMAIL = 'mike@formeragencyexecs.com'
 NAME = 'Vertline: Ultra Trainer'
 PITCH = ('Ultra training plans built on vert and time on feet, plus race day: '
          'splits, cutoffs, drop bags, crew and fuel.')
