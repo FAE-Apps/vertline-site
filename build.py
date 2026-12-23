@@ -84,7 +84,7 @@ index = f"""<p class="pitch">{html.escape(PITCH)}</p>
 <li><strong>Drop bags and crew</strong>: packing checklists, crew arrival windows and a crew sheet you can text.</li>
 <li><strong>Fueling</strong>: your carbs, fluid and sodium targets turned into totals and per-leg plans.</li>
 <li><strong>Guides and safety</strong>: 19 sourced guides, warning cards and an "I feel unwell" sheet. All free.</li>
-<li><strong>Private by design</strong>: no account, everything stays on your iPhone, works offline.</li>
+<li><strong>Private by design</strong>: no account, your training data stays on your iPhone, works offline.</li>
 </ul>
 <h2>Free and Premium</h2>
 <div class="tiers">
@@ -120,6 +120,8 @@ support = f"""<p>Need help with Vertline? Email <a href="mailto:{EMAIL}">{EMAIL}
 <p>Nothing is deleted. Premium items stay readable and in your export; editing them needs Premium again. Guides, safety warnings, your data and export are always free.</p>
 <h3>How do I export or erase my data?</h3>
 <p>Your data lives only on your iPhone; there's no account and we can't see or recover it. In More › Settings, tap Export to save one file of everything (plus a runs CSV) through the share sheet. Erase all data deletes everything Vertline stored on this iPhone (export first if you want a copy). Deleting the app also deletes its data.</p>
+<h3>What does "Share anonymous usage data" do?</h3>
+<p>When it's on, Vertline sends anonymous events, such as app opens, setup and Premium steps, so we know what to improve. It never includes your races, runs, notes or Apple Health data. Turn it off any time in More › Settings.</p>
 <h3>How do I switch between kilometers and miles?</h3>
 <p>Go to More › Settings › Units. Distances, vert and paces update everywhere; nothing you entered is lost.</p>
 <h3>Are cutoffs and split times accurate?</h3>
