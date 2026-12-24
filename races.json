@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "black-canyon-100k",
+    "name": "Black Canyon 100K",
+    "where": "Mayer to New River, Arizona",
+    "when": "Saturday, February 13, 2027",
+    "start": "07:00",
+    "start_note": "Three waves: 7:00, 7:30 and 8:00 AM (Arizona time)",
+    "distance": "62.2 miles",
+    "climb": "5,219 ft of climbing",
+    "limit": "20 hours from your wave's start",
+    "table_title": "Wave 1 cutoffs",
+    "table_note": "Clock times are for Wave 1 (7:00 AM). Cutoffs follow your own wave, so add 30 minutes for Wave 2 and 60 minutes for Wave 3.",
+    "goals": [12, 15, 18],
+    "stops": [
+      ["Antelope Mesa", 7.7, "09:15", "No"],
+      ["Hidden Treasure", 12.9, "10:45", "No"],
+      ["Bumble Bee Ranch", 19.4, "12:45", "Yes"],
+      ["Gloriana Mine", 24.0, "14:30", "No"],
+      ["Deep Canyon Ranch", 31.9, "17:00", "Yes"],
+      ["Black Canyon City Trailhead", 37.2, "19:00", "No"],
+      ["Cottonwood Gulch", 46.4, "22:00", "No"],
+      ["Table Mesa", 51.1, "23:30", "Yes"],
+      ["Doe Spring", 58.7, "02:00", "No"],
+      ["Finish, Emery Henderson", 62.3, "03:00", "Shuttle"]
+    ],
+    "takeaway": "The early cutoffs are the tight ones. At an even 18-hour pace, a Wave 1 runner reaches Antelope Mesa and Hidden Treasure with only a minute or two to spare, but Table Mesa about an hour and 45 minutes early.",
+    "crew": [
+      "Crew can meet 100K runners at Bumble Bee Ranch, Deep Canyon Ranch and Table Mesa.",
+      "The finish at Emery Henderson is reached by a free shuttle from the Anthem Outlets. The race says there is no parking at the trailhead or on New River Road.",
+      "Drop bags go to the same three crew stations and the finish."
+    ],
+    "pacers": "Pacers can join at Deep Canyon Ranch (mile 31.9), one at a time, and can swap at Table Mesa.",
+    "tips": "The race suggests putting a headlamp in the drop bag that matches your expected finish, because sunset is around 6:06 PM.",
+    "sources": [["Black Canyon Ultras, Aravaipa Running", "https://aravaiparunning.com/blackcanyon/"]],
+    "source_note": "The race page gives slightly different mileages for Table Mesa (51.1 and 50.9) and Bumble Bee Ranch (19.4 and 19.2). We used its aid station table."
+  },
+  {
+    "slug": "western-states-100",
+    "name": "Western States 100",
+    "where": "Olympic Valley to Auburn, California",
+    "when": "June 26-27, 2027",
+    "start": "05:00",
+    "start_note": "5:00 AM Saturday",
+    "distance": "100.2 miles",
+    "climb": "2,550 ft up to Emigrant Pass, then another 15,540 ft of climbing and 22,970 ft of descent",
+    "limit": "30 hours",
+    "table_title": "Cutoffs and the race's own pace estimates",
+    "table_note": "The 24-hour and 30-hour times are the race's estimates, not ours. A cutoff is the time you must have left the aid station, not the time you arrive.",
+    "official": ["24-hour runner", "30-hour runner"],
+    "stops": [
+      ["Duncan Canyon", 24.0, "12:30", "1 vehicle", "10:00", "11:15"],
+      ["Robinson Flat", 30.0, "14:10", "Shuttle", "11:30", "13:10"],
+      ["Dusty Corners", 38.7, "16:05", "1 vehicle", "13:10", "15:05"],
+      ["Last Chance", 43.6, "17:25", "No", "14:05", "16:20"],
+      ["Devil's Thumb", 48.0, "19:10", "No", "15:30", "18:05"],
+      ["El Dorado Creek", 53.2, "20:40", "No", "16:40", "19:30"],
+      ["Michigan Bluff", 56.0, "21:55", "Shuttle", "17:40", "20:50"],
+      ["Foresthill", 62.0, "23:45", "Yes", "19:15", "22:45"],
+      ["Peachstone (Cal-2)", 70.5, "02:40", "No", "21:20", "01:40"],
+      ["Rucky Chucky", 77.8, "05:00", "Near side, shuttle", "23:10", "04:00"],
+      ["Green Gate", 79.6, "05:50", "On foot", "23:45", "04:55"],
+      ["Auburn Lake Trails", 84.9, "07:15", "No", "01:05", "06:25"],
+      ["Quarry Rd", 90.5, "08:40", "No", "02:25", "08:00"],
+      ["Pointed Rocks", 94.2, "09:40", "On foot", "03:30", "09:15"],
+      ["Finish, Placer High School", 100.2, "11:00", "Yes", "05:00", "11:00"]
+    ],
+    "takeaway": "A 30-hour runner on the race's own schedule is about an hour ahead of the cutoffs from Robinson Flat to Rucky Chucky. That shrinks to 25 minutes by Pointed Rocks and to nothing at the finish. The race says cutoffs are not pacing targets.",
+    "crew": [
+      "Several crew vehicles can use Olympic Valley, Foresthill and the finish. Duncan Canyon and Dusty Corners allow one vehicle per runner.",
+      "Robinson Flat, Michigan Bluff and the near side of Rucky Chucky are reached by shuttle. Green Gate, Pointed Rocks and Robie Point are on foot only.",
+      "Drop bags are small: the race says they must fit a 6 by 8 inch opening and be no longer than 16 inches."
+    ],
+    "pacers": "One pacer at a time, from Foresthill (mile 62) to the finish. Runners who leave Michigan Bluff after 8:00 PM may pick up a pacer there.",
+    "tips": "The race also sets default cutoffs at Miller's Defeat, Dardanelles, Ford's Bar and Robie Point. Each equals the next station's cutoff, so we left them out of the table.",
+    "sources": [["Western States aid stations", "https://www.wser.org/aid-stations/"], ["2027 Participant Guide", "https://www.wser.org/participant-guide/"]],
+    "source_note": "The aid station table does not name a year, but the 2027 Participant Guide lists the same cutoffs."
+  },
+  {
+    "slug": "javelina-jundred",
+    "name": "Javelina Jundred 100 Mile",
+    "where": "McDowell Mountain, Arizona",
+    "when": "October 30-31, 2027",
+    "start": "06:00",
+    "start_note": "Two waves: 6:00 and 6:30 AM Saturday (Arizona time)",
+    "distance": "100 miles: one 22.3 mile loop, then four of 19.45 miles",
+    "climb": "6,296 ft of climbing",
+    "limit": "30 hours from your wave's start",
+    "table_title": "Wave 1 loop by loop",
+    "table_note": "Clock times are for Wave 1 (6:00 AM). Add 30 minutes for Wave 2. The race page lists a cutoff for starting Loop 5 and one for the finish.",
+    "goals": [20, 24, 28],
+    "stops": [
+      ["End of Loop 1", 22.3, null, "Yes"],
+      ["End of Loop 2", 41.75, null, "Yes"],
+      ["End of Loop 3", 61.2, null, "Yes"],
+      ["End of Loop 4, start Loop 5", 80.65, "06:00", "Yes"],
+      ["Finish", 100.1, "12:00", "Yes"]
+    ],
+    "takeaway": "Loop 5 is the cutoff to plan around. At an even 30-hour pace you would reach it about 10 minutes too late, so a runner chasing the final cutoff needs to be a little quicker over the first four loops.",
+    "crew": [
+      "Crew is only allowed at Javelina Jeadquarters, the start and finish area, so you see your crew once a loop.",
+      "There are two drop bag spots: Jeadquarters and Jackass Junction, about halfway round the loop.",
+      "Crew canopy spaces cost $100 and are reserved during registration."
+    ],
+    "pacers": "One pacer at a time, after three loops (61.2 miles) or at sunset, whichever comes first. Pacers start and stop at Jeadquarters and run the whole loop.",
+    "tips": "Runners finishing within 24 hours of their wave start earn the sub-24 buckle.",
+    "sources": [["Javelina Jundred, Aravaipa Running", "https://aravaiparunning.com/network/javelinajundred"], ["Crewing at Javelina", "https://aravaiparunning.com/network/javelinajundred/race-info/crewing-at-javelina"]],
+    "source_note": "The race page shows the 2027 dates, but its cutoff table was still dated 2026 when we checked. Expect the race to confirm 2027 cutoffs closer to the day."
+  }
+]
