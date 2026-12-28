@@ -23,6 +23,8 @@ SITE = json.loads((OUT / 'site.json').read_text())
 RACES = json.loads((OUT / 'races.json').read_text())
 RACES_CHECKED = 'December 24, 2026'
 URL = 'https://fae-apps.github.io/vertline-site/'
+# Optional: a dated price change that is announced but not in the App Store yet.
+PRICE_NOTE = f"<p>{html.escape(SITE['price_note'])}</p>" if SITE.get('price_note') else ''
 STORE_URL = f"https://apps.apple.com/app/id{SITE['app_store_id']}"
 EMAIL = 'mike@formeragencyexecs.com'
 NAME = 'Vertline: Ultra Trainer'
@@ -198,7 +200,7 @@ index = f"""<p class="pitch">{html.escape(PITCH)}</p>
 <li>Up to 3 active shoes</li>
 <li>Every guide, safety warning, export and erase</li>
 </ul></section>
-<section class="pro"><h3>Premium</h3><p class="price">{SITE['price_month']}/month or {SITE['price_year']}/year</p><ul>
+<section class="pro"><h3>Premium</h3><p class="price">{SITE['price_month']}/month or {SITE['price_year']}/year</p>{PRICE_NOTE}<ul>
 <li>Unlimited races and plans</li>
 <li>Split planner that counts hills, night and time in aid</li>
 <li>Per-station drop bags, crew plan and crew sheet</li>
