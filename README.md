@@ -10,7 +10,7 @@ Public pages for Vertline: Ultra Trainer (FAE Apps), served by GitHub Pages at h
 
 | Moment | Change |
 |---|---|
-| 1.0.0 is approved and live | `site.json`: `store_live` to `true`. Turns on the store link and Safari's app banner. and Apple's official badge (`app-store-badge.svg`). Then run the build. |
+| 1.0.0 is approved and live | `site.json`: `store_live` to `true`. Turns on Safari's app banner and Apple's official badge (`app-store-badge.svg`). Then run the build. |
 | Before 1.0.1 is submitted | Privacy policy, worded "from version 1.0.1": run with `--legal`, and commit only `privacy.html` if the new prices aren't live yet. |
 | The day new prices go live in App Store Connect | `site.json` prices, and `terms.html` with `--legal`. |
 
